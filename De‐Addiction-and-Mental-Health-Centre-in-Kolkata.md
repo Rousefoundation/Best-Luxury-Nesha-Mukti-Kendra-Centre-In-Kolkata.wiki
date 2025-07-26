@@ -1,0 +1,2 @@
+ROUSE Foundation is a leading [De-Addiction and Mental Health Centre in Kolkata](https://rousefoundation.in/rehabilitation-centre-in-kolkata/) offering personalized treatment plans for addiction recovery, mental health conditions, and behavioral therapy. With a team of trained counselors, psychiatrists, and caregivers, the center provides a safe, structured environment for individuals to heal and regain confidence.
+
